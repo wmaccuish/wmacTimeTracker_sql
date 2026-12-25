@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30413.136
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "wmacTimeTracker", "wmacTimeTracker\wmacTimeTracker.csproj", "{D17E2575-46D9-4512-99D1-12F88F9BFF91}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "wmacTimeTrackerUnitTests", "wmacTimeTrackerUnitTests\wmacTimeTrackerUnitTests.csproj", "{75BD18C3-BE54-456F-AA38-C086939BD99D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D17E2575-46D9-4512-99D1-12F88F9BFF91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D17E2575-46D9-4512-99D1-12F88F9BFF91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D17E2575-46D9-4512-99D1-12F88F9BFF91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D17E2575-46D9-4512-99D1-12F88F9BFF91}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75BD18C3-BE54-456F-AA38-C086939BD99D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75BD18C3-BE54-456F-AA38-C086939BD99D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75BD18C3-BE54-456F-AA38-C086939BD99D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75BD18C3-BE54-456F-AA38-C086939BD99D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D9EDB793-BE99-479C-931F-B17799340B9F}
+	EndGlobalSection
+EndGlobal
