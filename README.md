@@ -1,4 +1,4 @@
-# WMAC Time Tracker
+# wmacTimeTracker
 
 A Windows Forms desktop application for recording time spent on client software-development projects. Time entries are associated with a client, project, and contact, and can be exported to an Excel workbook for reporting.
 
